@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #ffcc00;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  section {
+    padding: 20px;
+  }
+  
+  footer {
+    background-color: #ffcc00;
+    text-align: center;
+    padding: 10px;
+  }
+  
+  /* Sticky header effect */
+  header.sticky {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  body {
+    padding-top: 100px; /* To offset fixed header */
+  }
+
+
+  #a {
+    height: 290px;
+  }
+
+  #b {
+    height: 250px;
+  }
+
+  #c {
+    height: 250px;
+  }
+
+  .ram2 {
+    
+  }
